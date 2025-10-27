@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_light"
+    android:fillViewport="true"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Fragment para el formulario de registro -->
+        <FrameLayout
+            android:id="@+id/fragmentLocationForm"
+            android:layout_width="match_parent"
+            android:layout_height="400dp" />
+
+        <!-- Fragment para búsqueda de ubicaciones del mundo -->
+        <FrameLayout
+            android:id="@+id/fragmentLocationSearch"
+            android:layout_width="match_parent"
+            android:layout_height="350dp" />
+
+        <!-- Fragment para la lista de ubicaciones -->
+        <FrameLayout
+            android:id="@+id/fragmentLocationsList"
+            android:layout_width="match_parent"
+            android:layout_height="400dp" />
+
+        <!-- Fragment para el mapa -->
+        <FrameLayout
+            android:id="@+id/fragmentMap"
+            android:layout_width="match_parent"
+            android:layout_height="500dp" />
+
+    </LinearLayout>
+
+</ScrollView>

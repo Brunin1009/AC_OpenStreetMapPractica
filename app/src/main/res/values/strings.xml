@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">OpenStreetMappractica</string>
+    <string name="select_location_prompt">Selecciona una ubicación</string>
+</resources>
